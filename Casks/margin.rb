@@ -1,6 +1,6 @@
 cask "margin" do
-  version "1.1.3"
-  sha256 "fedf087721569abc530887b087a4ad751b4413130bfe09296e63dcca88afbfbe"
+  version "1.1.4"
+  sha256 "a7c39952161636ea5a24efa02250af30b266ce598f4735c23b28e6b5999bfdfd"
 
   url "https://github.com/furkanakkurt/margin/releases/download/v#{version}/Margin-#{version}.dmg"
   name "Margin"
